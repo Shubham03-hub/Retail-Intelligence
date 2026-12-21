@@ -1,0 +1,101 @@
+sku,category,stock_on_hand,days_cover,status
+SKU095,Grocery,0,,overstock
+SKU087,Apparel,8,2.5,stockout risk
+SKU073,Home,74,6.0,stockout risk
+SKU082,Apparel,7,7.8,stockout risk
+SKU040,Grocery,2,8.6,stockout risk
+SKU096,Electronics,26,8.8,stockout risk
+SKU051,Electronics,37,8.9,stockout risk
+SKU017,Apparel,8,9.7,stockout risk
+SKU083,Home,2,10.6,stockout risk
+SKU098,Home,2,10.6,stockout risk
+SKU061,Electronics,187,11.8,stockout risk
+SKU026,Electronics,13,13.3,stockout risk
+SKU001,Electronics,4,13.8,stockout risk
+SKU034,Beauty,16,14.0,stockout risk
+SKU047,Apparel,22,14.8,stockout risk
+SKU075,Grocery,6,16.4,ok
+SKU084,Beauty,36,23.3,ok
+SKU089,Beauty,38,26.3,ok
+SKU043,Home,11,29.1,ok
+SKU013,Home,1,30.0,ok
+SKU055,Grocery,29,31.4,ok
+SKU007,Apparel,15,32.1,ok
+SKU011,Electronics,10,32.1,ok
+SKU058,Home,20,32.1,ok
+SKU099,Beauty,15,32.1,ok
+SKU035,Grocery,44,33.3,ok
+SKU050,Grocery,17,33.3,ok
+SKU000,Grocery,10,34.6,ok
+SKU080,Grocery,17,36.4,ok
+SKU086,Electronics,21,37.1,ok
+SKU032,Apparel,33,38.1,ok
+SKU027,Apparel,3,38.6,ok
+SKU010,Grocery,16,40.0,ok
+SKU090,Grocery,27,40.5,ok
+SKU070,Grocery,6,41.5,ok
+SKU030,Grocery,157,44.9,ok
+SKU085,Grocery,9,47.6,ok
+SKU091,Electronics,35,47.7,ok
+SKU009,Beauty,17,47.8,ok
+SKU022,Apparel,38,48.2,ok
+SKU002,Apparel,6,49.1,ok
+SKU031,Electronics,10,50.0,ok
+SKU006,Electronics,29,50.2,ok
+SKU049,Beauty,28,50.4,ok
+SKU074,Beauty,30,50.9,ok
+SKU063,Home,23,51.8,ok
+SKU015,Grocery,18,52.3,ok
+SKU081,Electronics,575,52.6,ok
+SKU012,Apparel,109,53.9,ok
+SKU064,Beauty,3,54.0,ok
+SKU019,Beauty,17,54.6,ok
+SKU033,Home,130,55.7,ok
+SKU038,Home,182,58.3,ok
+SKU076,Electronics,331,59.8,ok
+SKU042,Apparel,6,60.0,ok
+SKU053,Home,6,60.0,ok
+SKU066,Electronics,4,60.0,ok
+SKU060,Grocery,423,60.5,ok
+SKU046,Electronics,135,63.6,ok
+SKU056,Electronics,47,65.1,ok
+SKU068,Home,442,66.2,ok
+SKU003,Home,18,67.5,ok
+SKU014,Beauty,3,67.5,ok
+SKU008,Home,84,68.7,ok
+SKU004,Beauty,55,69.7,ok
+SKU077,Apparel,7,70.0,ok
+SKU052,Apparel,15,71.1,ok
+SKU092,Apparel,64,72.0,ok
+SKU048,Home,33,72.4,ok
+SKU029,Beauty,80,75.0,ok
+SKU067,Apparel,306,75.0,ok
+SKU025,Grocery,134,76.3,ok
+SKU020,Grocery,87,79.1,ok
+SKU079,Beauty,15,79.4,ok
+SKU021,Electronics,98,79.5,ok
+SKU062,Apparel,40,80.0,ok
+SKU059,Beauty,11,82.5,ok
+SKU016,Electronics,15,84.4,ok
+SKU018,Home,2,90.0,ok
+SKU036,Electronics,2,90.0,ok
+SKU045,Grocery,39,90.0,ok
+SKU065,Grocery,1,90.0,ok
+SKU088,Home,6,90.0,ok
+SKU057,Apparel,172,91.6,ok
+SKU005,Grocery,163,92.8,ok
+SKU039,Beauty,27,93.5,ok
+SKU094,Beauty,11,99.0,ok
+SKU028,Home,17,109.3,ok
+SKU054,Beauty,24,135.0,overstock
+SKU097,Apparel,120,142.1,overstock
+SKU044,Beauty,1241,143.6,overstock
+SKU071,Electronics,92,145.3,overstock
+SKU093,Home,18,147.3,overstock
+SKU069,Beauty,12,154.3,overstock
+SKU023,Home,271,163.7,overstock
+SKU037,Apparel,19,171.0,overstock
+SKU072,Apparel,117,172.6,overstock
+SKU024,Beauty,211,175.8,overstock
+SKU078,Home,11,198.0,overstock
+SKU041,Electronics,40,200.0,overstock
