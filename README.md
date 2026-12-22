@@ -29,7 +29,23 @@ Help business teams answer questions such as:
 4. Open the Power BI file in Power BI Desktop.
 
 ## Dashboard
-_Screenshot coming soon._
+
+An interactive Streamlit dashboard built on synthetic retail data (INR).
+
+### Key metrics
+![KPI cards](screenshots/kpi_cards.png)
+
+### Sales
+![Sales](screenshots/sales.png)
+
+### Products
+![Products](screenshots/products.png)
+
+### Customers
+![Customers](screenshots/customers.png)
+
+### Stock
+![Stock](screenshots/stocks.png)
 
 ## Author
 **Shubham Panchal**
